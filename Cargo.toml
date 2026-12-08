@@ -1,6 +1,6 @@
 [package]
 name = "glancemd-ultra"
-version = "0.11.2"
+version = "0.11.3"
 edition = "2021"
 description = "A lightweight native workspace editor for local Markdown and structured text projects."
 authors = ["VastNext"]
