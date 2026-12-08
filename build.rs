@@ -5,6 +5,8 @@ fn main() {
         return;
     }
 
+    println!("cargo:rerun-if-changed=Cargo.toml");
+
     let mut res = winresource::WindowsResource::new();
     res.set_icon("assets/icon.ico");
     res.compile().unwrap();

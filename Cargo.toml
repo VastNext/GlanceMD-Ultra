@@ -2,6 +2,14 @@
 name = "glancemd-ultra"
 version = "0.11.2"
 edition = "2021"
+description = "A lightweight native workspace editor for local Markdown and structured text projects."
+authors = ["VastNext"]
+license-file = "LICENSE"
+readme = "README.md"
+repository = "https://github.com/VastNext/GlanceMD-Ultra"
+homepage = "https://github.com/VastNext/GlanceMD-Ultra"
+keywords = ["markdown", "text-editor", "workspace", "notes"]
+categories = ["text-editors"]
 
 # 产物名与仓库名保持一致：GlanceMD-Ultra.exe
 [[bin]]
@@ -45,12 +53,24 @@ strip = "none"
 [package.metadata.packager]
 product-name = "GlanceMD-Ultra"
 identifier = "com.vastnext.glancemd-ultra"
-description = "面向本地 Markdown 与结构化文本项目的轻量原生工作区编辑器"
+description = "A lightweight native workspace editor for local Markdown and structured text projects."
+long-description = "GlanceMD Ultra is a lightweight native desktop editor for local Markdown and structured text projects. It includes workspace browsing, full-text search, Markdown preview, and editing tools without Electron or an external runtime."
 homepage = "https://github.com/VastNext/GlanceMD-Ultra"
 authors = ["VastNext"]
-category = "Utility"
+publisher = "VastNext"
+copyright = "Copyright © 2026 FountainChan; © 2025 Kim Skov Rasmussen"
+category = "Productivity"
 license-file = "LICENSE"
 icons = ["assets/icon.png"]
+
+[package.metadata.winresource]
+CompanyName = "VastNext"
+FileDescription = "Lightweight Markdown workspace editor"
+InternalName = "GlanceMD-Ultra"
+OriginalFilename = "GlanceMD-Ultra.exe"
+ProductName = "GlanceMD Ultra"
+LegalCopyright = "Copyright © 2026 FountainChan; © 2025 Kim Skov Rasmussen"
+Comments = "Local Markdown and structured text editing, project browsing, search, and preview."
 
 [[package.metadata.packager.file-associations]]
 extensions = ["md", "markdown"]
